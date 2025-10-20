@@ -1,0 +1,11 @@
+services:
+  trellentino:
+    build:
+      context: .
+      args:
+        SUB_DIR: trello-dashboard-app
+    image: trellentino:web
+    container_name: trellentino
+    ports:
+      - "8080:80"
+    restart: unless-stopped
