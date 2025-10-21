@@ -1,5 +1,5 @@
 # ========= Etapa 1: Build Angular =========
-FROM node:20-slim AS build
+FROM node:22-slim AS build
 
 # Subcarpeta donde está angular.json
 ARG SUB_DIR=trello-dashboard-app

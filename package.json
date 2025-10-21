@@ -1,4 +1,11 @@
 {
+  "name": "trello-dashboard",
+  "version": "0.1.0",
+  "description": "Trello Dashboard o Trellentino es una aplicacion para visualizar tableros de Trello de Tolentino con acceso a errores.",
+  "main": "server.js",
+  "scripts": {
+    "deploy": "npm version patch && docker build -t trello-dashboard . && docker tag trello-dashboard registry.moodrob.com/trello-dashboard && docker push registry.moodrob.com/trello-dashboard "
+  },
   "dependencies": {
     "chart.js": "^4.5.1"
   }
