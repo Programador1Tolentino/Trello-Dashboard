@@ -1,6 +1,6 @@
 {
   "name": "trello-dashboard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Trello Dashboard o Trellentino es una aplicacion para visualizar tableros de Trello de Tolentino con acceso a errores.",
   "main": "server.js",
   "scripts": {
